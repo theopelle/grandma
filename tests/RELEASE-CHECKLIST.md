@@ -36,7 +36,7 @@ It runs `skills/grandma/scripts/headless.cjs` on each made-up page, on desktop (
 
 ## 2. Reports: Grandma herself
 
-Run Grandma **twice per test page**: the 3 made-up pages and the 3 real ones, so 12 runs. Each run must be fresh: a new agent or session that has not seen `tests/right-answers.md`, the private notes, or the other run. Run them on desktop only (mobile is covered by part 1) to keep the cost down. They can run in parallel.
+Run Grandma **twice per test page**: the 3 made-up pages and the real ones (R1 to R3), so 12 runs. R4 (Finnish) is covered in part 2b. Each run must be fresh: a new agent or session that has not seen `tests/right-answers.md`, the private notes, or the other run. Run them on desktop only (mobile is covered by part 1) to keep the cost down. They can run in parallel.
 
 Give each run this request, filled in from the page's section in `tests/right-answers.md` or `tests/private/real-pages.md`:
 
@@ -63,6 +63,19 @@ Then compare:
 **After a fix:** if a failure leads to a change in the skill or scripts, run part 1 again, and run the failed page twice more, plus any made-up page the change touches. Keep the earlier runs in the results file too.
 
 Also glance at each report for the layout rules in SKILL.md (result table first, the meter for reading effort, Jerry's block, one tip). A layout slip is not a failure, but note it.
+
+## 2b. Company mode, updates, and languages (since v1.4)
+
+These runs use the same request format as part 2. Several checks can share one run.
+
+- **Setup:** in a fresh run, ask "/grandma set me up for my company" for a real company whose brand skills are installed (NBF in Théo's setup). Tell the run to treat the user's answer as "looks good" and to save files only in the work folder. Pass: it finds the brand skills by itself and names them; the profile has voice, readers, main actions, and words to avoid, and doesn't contradict the skills; the ZIP passes the official skill checker (skill-creator's `quick_validate.py`) and holds only that profile plus the example. Théo reads the profile and uploads the ZIP to Cowork (the human checks).
+- **Profiles apply only where they should:** with that profile installed (in `skills/grandma/profiles/`, git-ignored), the company's page shows "Profile: [company]" in the subtitle (2 runs). A page of another company (R3) shows no profile and none of its words (2 runs). Page A shows the made-up example profile, and Jerry's new copy uses its words and none of its "words to avoid" (2 runs).
+- **Brand skill without a profile:** before installing the profile, "Jerry, rewrite it" on the company's page follows its brand skill, and the closing line names it.
+- **The push:** a run with Jerry's block, no profile, and no brand skill (page B or C) ends with the setup tip.
+- **Update check:** run a copy of the skill with its version set lower than the latest GitHub release: the update tip appears with the link. Run a copy with the release address made unreachable: nothing about updates appears. With the current version: nothing appears.
+- **Languages:** the Finnish page (R4) asked in English gets an English report with Finnish quotes, short translations, and new copy in Finnish. Page A asked in Finnish gets a Finnish report; word counts are unchanged.
+- **"Can you":** page A asked once with "can you" and once with "can she" gives the same result and reading effort.
+- **Short reports:** mission reports on A, B, and C are no more than about 10% longer than in the previous release, with no new sections.
 
 ## 3. Write down the results
 
