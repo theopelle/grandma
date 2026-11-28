@@ -347,7 +347,7 @@ For screenshots, flag only obvious problems.
 
 **Images off (emails as HTML).** Many email apps block images. With images hidden and only alt text shown: is the main message still clear, and is the main button still a real text button? Stuck if the date, offer, or button exists only inside an image.
 
-Score: Works = 2, Wobbly = 1, Stuck = 0. Total divided by the maximum for the checks run, times 10, rounded. If only some checks ran, add "based on X checks".
+Score: Works = 2, Wobbly = 1, Stuck = 0. Total divided by the maximum for the checks run, times 10, rounded (a half rounds up). Count it from the finished check table, and check the sum once more before writing it: for example 4 Works, 5 Wobbly, and 1 Stuck is 13 out of 20, so 6.5, so **7/10**. If only some checks ran, add "based on X checks".
 
 ## Step 4C: Compare flow
 
