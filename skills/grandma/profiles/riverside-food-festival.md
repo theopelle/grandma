@@ -1,7 +1,7 @@
 ---
 company: Riverside Food Festival (made-up example)
 addresses: riverside-food.example, tests/pages/food-festival.html
-brand skill: none
+brand skills: none
 updated: 2026-11-28
 ---
 # Voice

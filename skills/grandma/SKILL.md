@@ -167,7 +167,7 @@ A company profile (made with Company setup) says how a company sounds, who reads
 
 **Whose voice Jerry writes in**, first match wins:
 1. A company profile that applies.
-2. An installed brand or tone-of-voice skill for the company that owns the page (only that company's, never another's).
+2. The company's own brand or tone-of-voice skills, if any are available to you: look for skills whose name or description has the company's name together with brand, voice, tone, style, or guidelines. Only that company's, never another's. A profile lists its skills under `brand skills`: read them too, and where they disagree with the profile, the skill wins.
 3. Otherwise, the page's own voice: Jerry matches the tone and words of the page or email he is fixing.
 
 ## Step 2: Get the content

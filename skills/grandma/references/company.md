@@ -15,9 +15,13 @@ Ask one short question, then wait:
 
 ## 2. Read
 
+**First, the company's own brand skills.** Many companies already have skills about their brand. Look through the skills available to you (their names and descriptions) for any about this company's brand, voice, tone of voice, writing style, or style guide: the company's name or short name is in the skill's name or description, together with words like brand, voice, tone, style, or guidelines. Read every one that matches. Never use a skill made for a different company.
+
+**Then the website.**
 - Read the home page plus up to 2 pages it links to that show the company's voice best (an about page, a main product or event page). Or read the 2 or 3 pages or emails the user gave. Never more than 3.
 - Read only the text. Use a web fetch tool, or `scripts/headless.cjs` with no answer phrases. No checks, no scores, no report.
-- If a brand or tone-of-voice skill for this company is installed, read it too. The profile must not contradict it, and can point to it.
+
+Build the profile from both. Where a brand skill and the website disagree (a spelling, how the company writes its name, a word to avoid), the skill wins. When you show the draft, say in one line which skills you used, for example "I also read your skills nbf-brand-guidelines and nbf-tone-of-voice." If you found none, say nothing about skills.
 
 ## 3. Draft, then let the user correct it
 
@@ -27,7 +31,7 @@ Fill in this template. Keep it under about 25 lines. Base every line on what you
 ---
 company: [short company name]
 addresses: [the web addresses it uses, comma-separated, for example example.com, shop.example.com]
-brand skill: [the name of an installed brand or tone-of-voice skill for this company, or none]
+brand skills: [the names of the company's brand or tone-of-voice skills you read, comma-separated, or none]
 updated: [date]
 ---
 # Voice
