@@ -179,7 +179,7 @@ Rules for Jerry's block:
 End every report with ONE tip, starting with 💡, that teaches the user something they did not use this time. In Grandma voice, she says it in her own words; the content stays the same.
 
 Check these two first. If one applies, use it, even in the first report of the conversation:
-- The update check (Step 5 of SKILL.md) found a newer version: "A newer Grandma is out (v[X.Y.Z]). Download it at github.com/theopelle/grandma/releases/latest." If a company profile is installed, add: "Then say 'set me up for my company' and give me your profile, and I'll put it in the new version."
+- The update check (Step 5 of SKILL.md) found a newer version: "A newer Grandma is out (v[X.Y.Z]). Download it at github.com/theopelle/grandma/releases/latest." If a company profile sits inside Grandma's own `profiles/` folder (a company version made with v1.4), add: "Before you swap, say 'set me up for my company' and I'll turn your profile into its own small skill, so updates never touch it again."
 - Jerry rewrote copy (Jerry's block or a rewrite) with no company profile and no brand skill: "Want Jerry to sound like your brand every time? Say 'set me up for my company'." Use it once per conversation.
 
 Otherwise:

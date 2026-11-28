@@ -2,7 +2,7 @@
 
 Read this when the user asks to set Grandma up for their company (menu option 5, or for example "set me up for my company", "set up my brand", "make a company version"). The rules for using a profile are in "Company profiles" in SKILL.md.
 
-The goal: a short company profile, approved by the user, and a company version of Grandma that uses it. Keep it quick: about 5 minutes for the user.
+The goal: a short company profile, approved by the user, handed over as a small profile skill that Grandma finds by herself. Keep it quick: about 5 minutes for the user.
 
 ## 1. Ask once
 
@@ -12,6 +12,7 @@ Ask one short question, then wait:
 
 - If the user already gave a page or email (for example from the menu), use it, and ask only for what is missing.
 - If they already have a profile (a file or pasted text, for example from an older Grandma), skip to step 4.
+- If they want to change an existing profile, show it, make the changes they ask for, and go to step 4.
 
 ## 2. Read
 
@@ -59,25 +60,40 @@ Show it in one code block and ask:
 
 Change what the user says, show it again, and repeat until they approve it.
 
-## 4. Save it and hand over the company version
+## 4. Hand over the profile skill
 
-File name: `profiles/[company-in-lowercase-with-dashes].md`, for example `profiles/nbf.md`.
+The profile becomes its own small skill, separate from Grandma. Grandma finds it by herself (see "Company profiles" in SKILL.md), so the company uploads it once, everyone who has Grandma uses it, and Grandma's own updates never touch it.
 
-**Where to save it, if you can write files:**
-- Grandma's own folder is a copy the user can edit (for example a git checkout): save it in its `profiles/` folder.
-- Grandma was installed as a Claude Code plugin (her folder path contains `/plugins/`): plugin updates replace that folder, so save it in `~/.claude/grandma/profiles/` instead.
-- Say in one line where you saved it.
+**Name:** `[company-in-lowercase-with-dashes]-grandma-profile`, for example `nbf-grandma-profile`: lowercase letters, numbers, and dashes only.
+- **Adding a client:** if a profile skill is already available (for example an agency adding its next client), keep its name. Copy all of its profiles into the new version, then add the new one. Uploading it replaces the old version.
+- **An agency starting fresh** (the user says they set Grandma up for clients): name it after the agency, and ask its name once if you don't know it.
 
-**The company ZIP, if you can run commands:**
-1. Copy Grandma's whole folder to a new temporary folder named `grandma`.
-2. Put the new profile in its `profiles/` folder. Remove any other company's profile from the copy (keep only the example profile and this one).
-3. Zip it so the `grandma` folder is at the top of the ZIP: `grandma-[company].zip`.
-4. Save it where the user can download it (their working folder, or the place your environment uses for files to share), and give it to them.
-5. Tell them, in one or two lines: "Upload it where you added Grandma before. It replaces the plain Grandma, so everyone who uses it gets your profile."
+**The skill is one file, `SKILL.md`:**
 
-**If you cannot make the ZIP** (no commands, or the copy fails): give the profile as text in one code block, and say:
+```
+---
+name: [name]-grandma-profile
+description: Grandma company profiles for [company or agency] ([its web addresses]). Read by the Grandma skill when it checks or rewrites these pages and emails. Not a skill to use on its own.
+---
+# Grandma company profiles: [company or agency]
 
-> Save this as `profiles/[company].md` inside the `grandma` folder, zip the `grandma` folder, and upload the ZIP where you added Grandma before.
+The Grandma skill reads this file. Each "## Profile" section is one company or client.
+
+## Profile: [company]
+[the approved profile: the lines between the --- marks, then Voice, Readers, Main actions, Words we use, Words to avoid, and Example lines]
+```
+
+For several clients, add one "## Profile: [client]" section per client, in the same file.
+
+**If you can run commands:**
+1. Make a folder named after the skill, with `SKILL.md` in it.
+2. Zip it so the folder is at the top of the ZIP: `[name]-grandma-profile.zip`. Save it where the user can download it, and give it to them.
+3. In Claude Code, also install it for the user: copy the folder to `~/.claude/skills/`. Say so in one line. It works from the next conversation.
+4. Tell them, in one or two lines: "Upload it as a skill, next to Grandma (for a whole team, the person who manages your skills uploads it once). Keep the plain Grandma: when she updates, your profile stays."
+
+**If you cannot make the ZIP:** give the whole `SKILL.md` in one code block, and say:
+
+> Save this as `SKILL.md` in a folder named `[name]-grandma-profile`, zip the folder, and upload the ZIP as a skill, next to Grandma.
 
 ## 5. Finish
 

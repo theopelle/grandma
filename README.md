@@ -46,7 +46,7 @@ Type `/grandma` with a link, and she'll ask what you'd like. Or say it straight 
 | **Try one thing** | `/grandma can you find the price on example.com?` | Whether she made it, the path she took, and how much she had to read |
 | **Compare it** | `/grandma compare example.com and other.com: can you find the price?` | Her favorite, why, what the other one does better, and what to change on yours |
 | **Rewrite it** | `Jerry, rewrite it` | New headlines, buttons, and email subject lines, ready to paste |
-| **Set her up for your company** | `set me up for my company` | A short profile of your brand's voice, readers, and words, then a company version of Grandma (a ZIP) so Jerry always writes like you |
+| **Set her up for your company** | `set me up for my company` | A short profile of your brand's voice, readers, and words, as a small extra skill you upload once next to Grandma, so Jerry always writes like you. Agencies keep all their clients in one. |
 | **Save it** | `save it as a PDF` | A branded report with Grandma's stamp: green "Grandma approved", amber "Needs work", or red "Failed the test" |
 
 It works with:
@@ -59,7 +59,7 @@ Good to know:
 - **For a sharper result,** tell her the main action (buy a ticket, register), your readers' top questions, and who your readers are.
 - **Only some checks?** Name them: `/grandma example.com, only headlines and buttons`.
 - **Any language.** Grandma may not be good with computers, but she's a polyglot: she checks pages and emails in any language, and answers in yours.
-- **Your brand, not Jerry's.** Without any setup, Jerry matches the voice of the page he fixes. With a brand or tone-of-voice skill installed, he follows it. With a company profile, he uses your words every time. Profiles stay private: only a made-up example is in this repository.
+- **Your brand, not Jerry's.** Without any setup, Jerry matches the voice of the page he fixes. With a brand or tone-of-voice skill installed, he follows it. With a company profile, he uses your words every time. A profile is its own small skill, so updating Grandma never touches it, and it stays private: only a made-up example is in this repository.
 - **Updates.** If you uploaded Grandma as a ZIP, she tells you when a newer version is out.
 
 ## Install
