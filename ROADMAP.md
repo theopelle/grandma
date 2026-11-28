@@ -9,7 +9,7 @@ Agreed on 12 November 2026. One focused improvement per release, each tested in 
 | v1.3.2 | Fixes from the Cowork test: private window, chat pop-ups, cookie boxes no longer blocking | Shipped 13 Nov 2026 (v1.3.2); Cowork test passed 28 Nov |
 | v1.4 | Company mode, shipped for one company (NBF), plus an update check for ZIP users, "can you" wording, and any language | Shipped 28 Nov 2026 (v1.4.0) |
 | Rollout | NBF team: demo and launch checklist | Planned |
-| v1.5 | Profiles as their own small skill; several clients, for agencies and freelancers | In progress (started 28 Nov 2026) |
+| v1.5 | Profiles as their own small skill; several clients, for agencies and freelancers | Built 28 Nov 2026 (v1.5.0); waiting for the Cowork test, then push and tag |
 | Launch | LinkedIn post | Planned |
 
 ## Every release
@@ -108,6 +108,8 @@ A failed test blocks the release until it is fixed or explained.
 6. A v1.4-style company ZIP (profile inside Grandma) still works.
 
 A failed test blocks the release until it is fixed or explained. Separately, before the launch: find an agency or freelancer to try v1.5.
+
+**v1.5.0 checked against the pass rules, 28 Nov 2026:** rules 1, 2, 3, 4, and 6 pass in Claude Code (full results in `tests/results/v1.5.0.md`). Plain Grandma found the NBF profile skill on her own; the two clients in one agency skill never crossed over; the "Which client?" question came up only when nothing matched. Fixes made along the way: profile skill descriptions are always in quotes (the official checker rejected one with a colon), and adding a client also updates the skill's description. New result rule: when the goal can't be done (for example every ticket sold out), reaching the shop or form where she'd act counts as "Made it, with effort", with what stopped her as a ⛔ point (Slush had split between that and "Gave up"). Still open: rule 5, Théo's Cowork test.
 - Find an agency or freelancer to test it.
 
 ## Launch
