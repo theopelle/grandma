@@ -7,7 +7,7 @@ Agreed on 12 November 2026. One focused improvement per release, each tested in 
 | v1.3 | Trust: test pages and a release checklist | Shipped 12 Nov 2026 (v1.3.0) |
 | v1.3.1 | Version number inside the skill | Shipped 13 Nov 2026 (v1.3.1) |
 | v1.3.2 | Fixes from the Cowork test: private window, chat pop-ups, cookie boxes no longer blocking | Shipped 13 Nov 2026 (v1.3.2); Cowork test passed 28 Nov |
-| v1.4 | Company mode, shipped for one company (NBF), plus an update check for ZIP users, "can you" wording, and any language | Built and checked 28 Nov 2026 (v1.4.0); waiting for the Cowork ZIP test, then push and tag |
+| v1.4 | Company mode, shipped for one company (NBF), plus an update check for ZIP users, "can you" wording, and any language | Built 28 Nov 2026 (v1.4.0); all checks passed, ready to push and tag |
 | Rollout | NBF team: demo and launch checklist | Planned |
 | v1.5 | Several clients, for agencies and freelancers | Planned |
 | Launch | LinkedIn post | Planned |
@@ -80,7 +80,7 @@ A failed test blocks the release until it is fixed or explained.
 
 **v1.4.0 checked against the pass rules, 28 Nov 2026:** all 11 pass, 3 of them after fixes (full results in `tests/results/v1.4.0.md`). Fixes made along the way: a crash on links that hold icons (also in v1.3.0 to v1.3.2), Jerry's closing line now names the profile or brand skill he followed, the order of the tips, the full-check score now counted from the check table (one run had miscounted 5 instead of 7), the any-language wording, and always giving the script the answer phrases. Setup found NBF's two brand skills on its own. Still open:
 - ~~Théo reads the NBF profile (rule 2).~~ Approved 28 Nov 2026: "it looks good and correct".
-- Théo uploads the NBF company ZIP in Cowork, runs one check on nbforum.com, and tries "set me up for my company" there (rule 3).
+- ~~Théo uploads the NBF company ZIP in Cowork and runs one check on nbforum.com (rule 3).~~ Passed 28 Nov 2026: "Profile: NBF" shown, Jerry followed the profile ("1,090€"), and the chat box over the Standard price on mobile was caught. Still untried, not blocking: whether "set me up for my company" can build a ZIP inside Cowork.
 - **Decision, 28 Nov 2026:** Jerry's block (the list of changes to paste to a colleague) is written in the page's language, since it usually goes to whoever looks after the page. The rest of the report follows the user's language.
 
 ## Rollout at NBF
