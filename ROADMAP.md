@@ -81,7 +81,7 @@ A failed test blocks the release until it is fixed or explained.
 **v1.4.0 checked against the pass rules, 28 Nov 2026:** all 11 pass, 3 of them after fixes (full results in `tests/results/v1.4.0.md`). Fixes made along the way: a crash on links that hold icons (also in v1.3.0 to v1.3.2), Jerry's closing line now names the profile or brand skill he followed, the order of the tips, the full-check score now counted from the check table (one run had miscounted 5 instead of 7), the any-language wording, and always giving the script the answer phrases. Setup found NBF's two brand skills on its own. Still open:
 - Théo reads the NBF profile (rule 2).
 - Théo uploads the NBF company ZIP in Cowork, runs one check on nbforum.com, and tries "set me up for my company" there (rule 3).
-- Question for Théo: when someone asks in Finnish about an English page, should Jerry's block follow the user's language (the current rule) or the page's language? Both runs used the page's language.
+- **Decision, 28 Nov 2026:** Jerry's block (the list of changes to paste to a colleague) is written in the page's language, since it usually goes to whoever looks after the page. The rest of the report follows the user's language.
 
 ## Rollout at NBF
 
