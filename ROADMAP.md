@@ -7,7 +7,7 @@ Agreed on 12 November 2026. One focused improvement per release, each tested in 
 | v1.3 | Trust: test pages and a release checklist | Shipped 12 Nov 2026 (v1.3.0) |
 | v1.3.1 | Version number inside the skill | Shipped 13 Nov 2026 (v1.3.1) |
 | v1.3.2 | Fixes from the Cowork test: private window, chat pop-ups, cookie boxes no longer blocking | Shipped 13 Nov 2026 (v1.3.2); Cowork test passed 28 Nov |
-| v1.4 | Company mode, shipped for one company (NBF), plus an update check for ZIP users, "can you" wording, and any language | Next: ready to start |
+| v1.4 | Company mode, shipped for one company (NBF), plus an update check for ZIP users, "can you" wording, and any language | In progress (started 28 Nov 2026) |
 | Rollout | NBF team: demo and launch checklist | Planned |
 | v1.5 | Several clients, for agencies and freelancers | Planned |
 | Launch | LinkedIn post | Planned |
