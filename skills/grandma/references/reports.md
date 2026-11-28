@@ -167,6 +167,8 @@ Directly under the code block, always add this line in italics:
 
 In normal voice, use: *The suggested copy is a starting point. Adapt it to your brand's voice before using it.*
 
+If Jerry followed a company profile or the company's brand skills, use this line instead, naming them: *Jerry followed your [profile / brand skill names]. Give it a quick read before it goes live.* In normal voice: *The suggested copy follows [names]. Review it before publishing.*
+
 Rules for Jerry's block:
 - Include every fix from the report, most important first. Merge fixes that are the same action.
 - Give Before and After whenever the fix is a text change (headline, button label, subject line, preview text, form label).
