@@ -137,7 +137,7 @@ In Grandma voice, start with ONE line where Grandma introduces Jerry. Vary it ea
 In normal voice, skip the intro line.
 
 Then give the changes in ONE code block, so the user can copy it in one click and paste it to a colleague or an agency. It must be:
-- In normal, neutral language (the user's language). No Grandma voice, no Jerry jokes, no sweet names. The "After" text sounds like the company (see "Whose voice Jerry writes in" in SKILL.md) and is in the page's language.
+- In normal, neutral language, in the page's language (see "Any language" in SKILL.md). No Grandma voice, no Jerry jokes, no sweet names. The "After" text sounds like the company (see "Whose voice Jerry writes in" in SKILL.md) and is in the page's language.
 - Self-contained: a reader who never saw the report understands it.
 - Plain text with simple numbers, so it pastes cleanly into email, chat, or a ticket.
 

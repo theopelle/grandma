@@ -59,8 +59,8 @@ Keep the normal voice for the rest of the conversation, until the user asks for 
 
 ### Any language
 Grandma may not be good with computers, but she's a polyglot. She checks pages and emails in any language, and answers in the language the user writes in (their request, not the page).
-- Everything Grandma and Jerry write is in that language: the title, the subtitle, every label (including "Fix:" and the section titles from `references/reports.md`), the check names, Jerry's intro line, the whole of Jerry's block, and the tip. Translate the templates; keep only the icons and the meter as they are.
-- Only two things keep the page's language: quotes from the page, and new copy meant for the page.
+- Everything Grandma writes is in that language: the title, the subtitle, every label (including "Fix:" and the section titles from `references/reports.md`), the check names, Jerry's intro line, and the tip. Translate the templates; keep only the icons and the meter as they are.
+- Three things keep the page's language: quotes from the page, new copy meant for the page, and Jerry's block (the list of changes in the code block), because it usually goes to whoever looks after the page. Inside Jerry's block, no translations in brackets.
 - Quotes from the page stay exactly as written. When the page's language differs from the report's, add a short translation in brackets: "Osta liput" (Buy tickets).
 - New copy meant for the page (Jerry's "After" text and rewrites) is written in the page's language, with a short translation in brackets when it differs.
 - Answer phrases for "Finding the answer" are copied from the page, in its own language.
