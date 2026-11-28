@@ -99,13 +99,15 @@ A failed test blocks the release until it is fixed or explained.
 - **Decision, 28 Nov 2026: profiles live in their own small skill** (for example "nbf-grandma-profile"), not inside a company copy of Grandma. The admin uploads it once for the whole organization; everyone uses the plain public Grandma, which finds the profile skill the same way she finds brand skills. Grandma updates never need a rebuilt company ZIP, and editing a profile means re-uploading only the small skill. (The other option, a shared doc read through a connector, was not picked.) v1.4 company ZIPs keep working.
 - **Decision, 28 Nov 2026: v1.5 starts right away,** before the NBF rollout. This changes the original order (v1.4, rollout, v1.5). The profile skill also makes the rollout simpler: the admin uploads plain Grandma plus the NBF profile skill once.
 
-**Proposed pass rules for the v1.5 release check (waiting for Théo's approval):**
+**Pass rules for the v1.5 release check (approved by Théo, 28 Nov 2026):**
 1. Everything from v1.4 still passes.
 2. Setup builds a small profile skill (not a copy of Grandma). It passes the official skill checker, and plain Grandma finds and uses it: 2 runs on nbforum.com show "Profile: NBF".
 3. Adding a second client to an existing profile skill gives one skill with both. Each client's page gets its own profile, and neither client's words show up in the other's report (2 runs each).
 4. A page that matches no client gets "Which client is this for?" with a "none" option. "None" gives a normal report.
 5. Théo uploads the NBF profile skill plus plain v1.5 Grandma in Cowork: a check on nbforum.com shows "Profile: NBF".
 6. A v1.4-style company ZIP (profile inside Grandma) still works.
+
+A failed test blocks the release until it is fixed or explained. Separately, before the launch: find an agency or freelancer to try v1.5.
 - Find an agency or freelancer to test it.
 
 ## Launch
