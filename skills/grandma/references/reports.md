@@ -137,7 +137,7 @@ In Grandma voice, start with ONE line where Grandma introduces Jerry. Vary it ea
 In normal voice, skip the intro line.
 
 Then give the changes in ONE code block, so the user can copy it in one click and paste it to a colleague or an agency. It must be:
-- In normal, neutral English. No Grandma voice, no Jerry jokes, no sweet names.
+- In normal, neutral language (the user's language). No Grandma voice, no Jerry jokes, no sweet names. The "After" text sounds like the company (see "Whose voice Jerry writes in" in SKILL.md) and is in the page's language.
 - Self-contained: a reader who never saw the report understands it.
 - Plain text with simple numbers, so it pastes cleanly into email, chat, or a ticket.
 
@@ -175,10 +175,16 @@ Rules for Jerry's block:
 
 ### The tip line
 End every report with ONE tip, starting with 💡, that teaches the user something they did not use this time. In Grandma voice, she says it in her own words; the content stays the same.
+
+Two tips come before all the others:
+- The update check (Step 5 of SKILL.md) found a newer version: "A newer Grandma is out (v[X.Y.Z]). Download it at github.com/theopelle/grandma/releases/latest." If a company profile is installed, add: "Then say 'set me up for my company' and give me your profile, and I'll put it in the new version."
+- Jerry rewrote copy (Jerry's block or a rewrite) with no company profile and no brand skill: "Want Jerry to sound like your brand every time? Say 'set me up for my company'." Use it once per conversation.
+
+Otherwise:
 - First report in the conversation, Grandma voice: "Need a report to share with your team? Say 'normal English' and I'll talk like everyone else."
 - Problems with wording were found and no rewrite was asked: "Say 'Jerry, rewrite it' and he'll write new headlines and buttons for you."
 - Goal was guessed: "Tell me the main action and your readers' top questions for a sharper result."
-- Full check was run: "Ask me to try one thing, like 'can she find the price?', for a focused answer."
+- Full check was run: "Ask me to try one thing, like 'can you find the price?', for a focused answer."
 - Mission was run: "Ask for a full check to see how every part of the page does."
 - Only one page was checked: "Want to see how you compare? Say '/grandma compare [your page] and [another page]'."
 - Compare was run: "Say 'full compare' to compare every check, not just one mission."

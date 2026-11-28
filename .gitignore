@@ -3,3 +3,6 @@
 design/
 tests/private/
 .impeccable/
+# Company profiles are private; only the made-up example is public.
+skills/grandma/profiles/*
+!skills/grandma/profiles/riverside-food-festival.md

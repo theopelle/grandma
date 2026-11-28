@@ -17,7 +17,7 @@ Word counts were set by counting the page text by hand (a plain word count of th
 
 `tests/pages/food-festival.html` · a landing page
 
-**Mission for the report runs:** "Can she find the ticket price?" · desktop
+**Mission for the report runs:** "Can you find the ticket price?" · desktop
 
 | | Right answer |
 |---|---|
@@ -49,7 +49,7 @@ Extract: `buttons` = ["Discover more"]; `bold` = none; `headings` include "H1: R
 
 `tests/pages/coaching-workshop.html` · a landing page with a sign-up form
 
-**Mission for the report runs:** "Can she sign up for the free workshop?" · desktop
+**Mission for the report runs:** "Can you sign up for the free workshop?" · desktop
 
 | | Right answer |
 |---|---|
@@ -76,7 +76,7 @@ Extract: `buttons` = ["Explore", "Submit"]; `forms` = one form, 2 fields, both `
 
 `tests/pages/concert-email.html` · an email preview, built with tables like a real marketing email
 
-**Mission for the report runs:** "Can she find the concert date in this email?" · desktop · give it as an email preview link
+**Mission for the report runs:** "Can you find the concert date in this email?" · desktop · give it as an email preview link
 
 | | Right answer |
 |---|---|

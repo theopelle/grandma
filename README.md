@@ -46,6 +46,7 @@ Type `/grandma` with a link, and she'll ask what you'd like. Or say it straight 
 | **Try one thing** | `/grandma can you find the price on example.com?` | Whether she made it, the path she took, and how much she had to read |
 | **Compare it** | `/grandma compare example.com and other.com: can you find the price?` | Her favorite, why, what the other one does better, and what to change on yours |
 | **Rewrite it** | `Jerry, rewrite it` | New headlines, buttons, and email subject lines, ready to paste |
+| **Set her up for your company** | `set me up for my company` | A short profile of your brand's voice, readers, and words, then a company version of Grandma (a ZIP) so Jerry always writes like you |
 | **Save it** | `save it as a PDF` | A branded report with Grandma's stamp: green "Grandma approved", amber "Needs work", or red "Failed the test" |
 
 It works with:
@@ -57,6 +58,9 @@ Good to know:
 - **Sharing with your team?** Say `answer in normal English` for the same report without the grandma voice.
 - **For a sharper result,** tell her the main action (buy a ticket, register), your readers' top questions, and who your readers are.
 - **Only some checks?** Name them: `/grandma example.com, only headlines and buttons`.
+- **Any language.** Grandma may not be good with computers, but she's a polyglot: she checks pages and emails in any language, and answers in yours.
+- **Your brand, not Jerry's.** Without any setup, Jerry matches the voice of the page he fixes. With a brand or tone-of-voice skill installed, he follows it. With a company profile, he uses your words every time. Profiles stay private: only a made-up example is in this repository.
+- **Updates.** If you uploaded Grandma as a ZIP, she tells you when a newer version is out.
 
 ## Install
 
@@ -172,6 +176,7 @@ Grandma never submits forms, buys anything, logs in, or types personal data. She
 
 - Loading times are measured from the AI's browser, so they depend on the connection. Treat them as a rough signal.
 - Screenshot results are estimates. Colors and sizes can't be measured from an image.
+- Word counts are only estimates for languages written without spaces between words (Chinese, Japanese, Thai).
 - This is a quick, low-cost check. It does not replace testing with real users.
 
 ## Contributing

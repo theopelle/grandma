@@ -46,7 +46,7 @@ After: "..."
 
 Rules for the rewrite:
 - Use only facts that are on the page or email. Never invent prices, dates, names, or numbers. If a key fact Grandma needed is missing, write a placeholder like [add the price here].
-- Keep the original tone (formal, playful, and so on), but in simple English with short sentences.
+- Write in the company's voice, following "Whose voice Jerry writes in" in SKILL.md: a company profile, a brand skill, or the page's own tone. With a profile, use its words and never its words to avoid. Keep it simple, with short sentences, in the page's language.
 - Put the most important fact first in every line.
 - Buttons say what happens next, in 2 to 4 words.
 - Keep each item about the same length as the original, or shorter.
