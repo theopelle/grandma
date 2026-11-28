@@ -61,6 +61,22 @@ Agreed on 12 November 2026. One focused improvement per release, each tested in 
 - **Update check for ZIP users (decision, 13 Nov 2026).** People who uploaded Grandma as a ZIP (Cowork, claude.ai, a company's Claude) never get updates by themselves. So when she has internet access, Grandma compares her own version with the latest GitHub release. If a newer one is out, her tip line says so, for example: "A newer Grandma is out (v1.4). Download it at github.com/theopelle/grandma/releases/latest." If she can't check, she says nothing. Claude Code plugin users don't need this: they get updates through the plugin.
 - **"Can you" wording (decision, 13 Nov 2026).** People talk to Grandma directly, so the examples in the skill, the menu follow-up, the README, and the release-checklist prompts say "Can you…". She still understands "Can she…" and "Can a visitor…". Report titles stay "Can Grandma [goal]?", and the normal (non-Grandma) voice stays in the third person.
 - **Any language (decision, 13 Nov 2026).** Grandma checks pages and emails in any language and answers in the user's language. Quotes from the page stay as written, with a short translation in brackets when the languages differ. README line: "Grandma may not be good with computers, but she's a polyglot: she checks pages and emails in any language, and answers in yours." README limits: word counts are only estimates for languages written without spaces (Chinese, Japanese, Thai). For the v1.4 release check, add a Finnish real page to the private test pages.
+- **Brand skills found on her own (decision, 28 Nov 2026).** Many companies already have brand or tone-of-voice skills installed (NBF has `nbf-brand-guidelines` and `nbf-tone-of-voice`). Grandma looks for them by herself: during "Set me up for your company" she reads any installed brand skills first, then the website, and builds the profile from both, saying which skills she used. The skill wins where they disagree. Jerry also uses them when no profile exists.
+
+**Pass rules for the v1.4 release check (approved by Théo, 28 Nov 2026):**
+1. Everything from v1.3 still passes (numbers on pages A to D; reports on A, B, C, and R1 to R3), with the same rules.
+2. Setup for NBF: with NBF's brand skills installed, Grandma finds them by herself, says which ones she used, and drafts a profile (voice, readers, main actions, words to avoid) that doesn't contradict them (for example "NBF 2027", never "NBF27"). Théo reads it and says it sounds like NBF: the one human check.
+3. ZIP: built in Claude Code, passes the official skill checker, holds the profile, and runs when uploaded to Cowork. If Cowork can't build the ZIP itself, giving the profile as text counts as a pass.
+4. A profile shows only when it applies: with the NBF profile installed, 2 runs on a non-NBF page (Slush, page A) show no "Profile:" line and no NBF wording; 2 runs on nbforum.com show "Profile: NBF".
+5. Made-up example profile on test page A: Jerry's rewrite uses the profile's words and none of its words to avoid. 2 runs.
+6. Brand skill: with the NBF tone-of-voice skill installed and no profile, a rewrite of nbforum.com follows it.
+7. The push: a rewrite with no profile and no brand skill ends with the tip that offers setup.
+8. Update check: an older copy shows the update tip with the right link; the latest copy, or one offline, says nothing about updates.
+9. Any language: the Finnish real page asked in English gets an English report, Finnish quotes with short English translations, and Before/After copy in Finnish. Page A asked in Finnish gets a Finnish report. Word counts unchanged.
+10. "Can you": "can you" and "can she" requests on page A give the same result and reading effort.
+11. Short reports: mission reports on A, B, and C are no more than about 10% longer than in v1.3.2, with no new sections.
+
+A failed test blocks the release until it is fixed or explained.
 
 ## Rollout at NBF
 
