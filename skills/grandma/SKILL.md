@@ -284,6 +284,8 @@ Result, decided by these rules only:
 - **Made it, with effort**: she reached the goal, but the reading effort is 2 or 3, or something blocked her and she had to work around it.
 - **Gave up**: see point 5 above. A reading effort of 4 is always Gave up.
 
+If she reaches the step where she would act (the shop, the form, the booking page) but the action itself is not on offer (sold out, closed, not open yet), the result is **Made it, with effort**: the page got her there. Say what stopped her as a ⛔ point.
+
 Something **blocked her** (⛔ in the report) when she could not go on until she dealt with it: a pop-up or chat box covering the main button, the answer she is looking for, or about a third of the screen, a cookie box she cannot close, a button that goes nowhere or to the wrong place, a main button whose label does not match her goal, or text too faint to read (under 3:1). Anything that only slowed her down is ⚠️ and does not change the result, for example a chat box or pop-up that appears but covers nothing important. A cookie box she can close is neither: visitors close them within seconds, so she closes it and moves on, with no point in the report. Name the pop-up and what it covered: "A chat box popped up over the First Class price."
 
 Clicks count the links and buttons that take her to another page or another spot on the page. Closing a cookie box, opening a menu, or changing a quantity is not a click.
