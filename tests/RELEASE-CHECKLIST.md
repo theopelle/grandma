@@ -77,6 +77,17 @@ These runs use the same request format as part 2. Several checks can share one r
 - **"Can you":** page A asked once with "can you" and once with "can she" gives the same result and reading effort.
 - **Short reports:** mission reports on A, B, and C are no more than about 10% longer than in the previous release, with no new sections.
 
+## 2c. Profile skills and several clients (since v1.5)
+
+- **Setup builds a profile skill:** a setup run (as in 2b) hands over `[name]-grandma-profile`, not a copy of Grandma. It passes the official skill checker.
+- **The company's profile skill:** with only that skill installed (and no profile inside Grandma), 2 runs on the company's page show "Profile: [company]".
+- **Several clients:** use the made-up agency skill in `tests/profiles/example-agency-grandma-profile/` (or let a setup run add a second client to it, and check that the result holds both). Pages B and C each get their own client's profile, with none of the other's words (2 runs each).
+- **Which client?:** with the agency skill, page D (no client matches) gets "Which client is this for?" with each client plus "None"; "None" gives a normal report. With only one company's skill, a page of another company (R3) gets no question.
+- **Old company versions:** a copy of Grandma with a profile in its own `profiles/` folder (made with v1.4) still shows that profile.
+- **Human check:** Théo uploads the company's profile skill and the plain new Grandma to Cowork, and a check on the company's page shows the profile.
+
+To give a test run an installed skill, add one line to the request: "Besides your usual skills, this skill is also installed and available to you: `[name]`, in the folder `[path]`."
+
 ## 3. Write down the results
 
 - Made-up pages: `tests/results/v<version>.md` (public). One table for the numbers, one for the reports, then a list of every failure with what was fixed or why it is acceptable.
