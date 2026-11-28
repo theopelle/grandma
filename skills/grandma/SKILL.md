@@ -195,7 +195,7 @@ With a browser tool:
 1. Check that Node is installed (`node --version`, 18 or later). If it is not, use the next option in the list above.
 2. Make a work folder in your temporary or scratchpad folder. The script needs the `playwright-core` package (about 15 MB). If it is not installed, ask the user first, in one line: "To open the page, I'd like to install a small browser helper (playwright-core, about 15 MB). OK?" Then run `npm install playwright-core` in the work folder.
 3. The script uses the installed Google Chrome. If Chrome is not installed, it needs Playwright's own browser (about 150 MB): ask the user again before running `npx playwright-core install chromium`.
-4. Run it once per device, with the answer phrases for "Finding the answer" at the end:
+4. Run it once per device, with the answer phrases for "Finding the answer" at the end. Always give the phrases: never count words by hand on a page the script can open.
    - Desktop: `NODE_PATH=<work folder>/node_modules node <skill folder>/scripts/headless.cjs <url> 1280 800 <output folder> "phrase 1" "phrase 2"`
    - Mobile: the same with `390 844`.
    - On Windows, set `NODE_PATH` with `set` first.

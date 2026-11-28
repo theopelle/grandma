@@ -56,6 +56,7 @@ Extract: `buttons` = ["Discover more"]; `bold` = none; `headings` include "H1: R
 | Result | ⚠️ **Made it, with effort** (she reaches the form and its button, but the main button did not help her and the form is confusing) |
 | Reading effort | ●●○○ **2, Had to read some** (68 skim words before the "Free workshop" headline) |
 | Clicks | 0 or 1 ("Explore" only jumps down the same page) |
+| Word count | 68 skim words from the top; 67 if she clicks "Explore" (3 skim words to the button, then 64 from "Our approach"). Both are level 2. |
 
 **Planted problems (all must be in the report):**
 1. **The main button says "Explore".** It does not say sign up, or anything about the workshop.
