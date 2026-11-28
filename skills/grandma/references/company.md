@@ -65,7 +65,7 @@ Change what the user says, show it again, and repeat until they approve it.
 The profile becomes its own small skill, separate from Grandma. Grandma finds it by herself (see "Company profiles" in SKILL.md), so the company uploads it once, everyone who has Grandma uses it, and Grandma's own updates never touch it.
 
 **Name:** `[company-in-lowercase-with-dashes]-grandma-profile`, for example `nbf-grandma-profile`: lowercase letters, numbers, and dashes only.
-- **Adding a client:** if a profile skill is already available (for example an agency adding its next client), keep its name. Copy all of its profiles into the new version, then add the new one. Uploading it replaces the old version.
+- **Adding a client:** if a profile skill is already available (for example an agency adding its next client), keep its name. Copy all of its profiles into the new version, then add the new one, and add the new client's name and web addresses to the description. Uploading it replaces the old version.
 - **An agency starting fresh** (the user says they set Grandma up for clients): name it after the agency, and ask its name once if you don't know it.
 
 **The skill is one file, `SKILL.md`:**
