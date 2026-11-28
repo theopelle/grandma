@@ -73,7 +73,7 @@ The profile becomes its own small skill, separate from Grandma. Grandma finds it
 ```
 ---
 name: [name]-grandma-profile
-description: Grandma company profiles for [company or agency] ([its web addresses]). Read by the Grandma skill when it checks or rewrites these pages and emails. Not a skill to use on its own.
+description: "Grandma company profiles for [company or agency] ([its web addresses]). Read by the Grandma skill when it checks or rewrites these pages and emails. Not a skill to use on its own."
 ---
 # Grandma company profiles: [company or agency]
 
@@ -83,7 +83,7 @@ The Grandma skill reads this file. Each "## Profile" section is one company or c
 [the approved profile: the lines between the --- marks, then Voice, Readers, Main actions, Words we use, Words to avoid, and Example lines]
 ```
 
-For several clients, add one "## Profile: [client]" section per client, in the same file.
+Keep the description in double quotes, with no double quotes or angle brackets inside it. For several clients, add one "## Profile: [client]" section per client, in the same file. If you can, check the folder with the skill-creator's `quick_validate.py` before handing it over.
 
 **If you can run commands:**
 1. Make a folder named after the skill, with `SKILL.md` in it.
