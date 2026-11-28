@@ -35,12 +35,12 @@
     if (el.matches('button,[role=button],input[type=submit],input[type=button]')) return el;
     if (el.tagName !== 'A') return null;
     if (/btn|button|cta/i.test(el.getAttribute('class') || '')) return el;
-    const t = el.innerText.trim(); if (!t) return null;
+    const t = (el.innerText || "").trim(); if (!t) return null;
     const looks = e => { const s = getComputedStyle(e); return /btn|button|cta/i.test(e.getAttribute('class') || '') ||
       parseFloat(s.borderTopWidth) > 0 || (solid(s.backgroundColor) && s.backgroundColor !== bgBehind(e.parentElement)); };
-    for (let e = el, i = 0; e && i < 3 && e.innerText.trim() === t; e = e.parentElement, i++) if (looks(e)) return e;
+    for (let e = el, i = 0; e && i < 3 && (e.innerText || "").trim() === t; e = e.parentElement, i++) if (looks(e)) return e;
     // Some email builders put the colored box inside the link instead.
-    return [...el.querySelectorAll('*')].find(e => e.innerText.trim() === t && looks(e)) || null;
+    return [...el.querySelectorAll('*')].find(e => (e.innerText || "").trim() === t && looks(e)) || null;
   };
   // A link address that is a leftover placeholder (like "[link]") or empty: the button goes nowhere.
   // Links with no address at all, or "#", are usually page controls (tabs, "show more"), so they are not flagged.

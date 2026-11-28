@@ -11,11 +11,11 @@
   const solid = c => c && c !== 'transparent' && !/rgba\(.*,\s*0\)$/.test(c);
   const bgBehind = el => { for (let e = el; e; e = e.parentElement) { const c = getComputedStyle(e).backgroundColor; if (solid(c)) return c; }
     return 'rgb(255, 255, 255)'; };
-  const buttonLink = el => { const a = el.closest('a'); if (!a) return false; const t = a.innerText.trim(); if (!t) return false;
+  const buttonLink = el => { const a = el.closest('a'); if (!a) return false; const t = (a.innerText || "").trim(); if (!t) return false;
     const looks = e => { const s = getComputedStyle(e); return /btn|button|cta/i.test(e.getAttribute('class') || '') ||
       parseFloat(s.borderTopWidth) > 0 || (solid(s.backgroundColor) && s.backgroundColor !== bgBehind(e.parentElement)); };
-    for (let e = a, i = 0; e && i < 3 && e.innerText.trim() === t; e = e.parentElement, i++) if (looks(e)) return true;
-    return [...a.querySelectorAll('*')].some(e => e.innerText.trim() === t && looks(e)); };
+    for (let e = a, i = 0; e && i < 3 && (e.innerText || "").trim() === t; e = e.parentElement, i++) if (looks(e)) return true;
+    return [...a.querySelectorAll('*')].some(e => (e.innerText || "").trim() === t && looks(e)); };
   // Side menus without proper tags: a narrow, full-height panel against the left or right edge.
   const inSidePanel = el => { for (let e = el; e && e !== document.body; e = e.parentElement) {
       const r = e.getBoundingClientRect();
