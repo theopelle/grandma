@@ -73,7 +73,7 @@ These runs use the same request format as part 2. Several checks can share one r
 - **Brand skill without a profile:** before installing the profile, "Jerry, rewrite it" on the company's page follows its brand skill, and the closing line names it.
 - **The push:** a run with Jerry's block, no profile, and no brand skill (page B or C) ends with the setup tip.
 - **Update check:** run a copy of the skill with its version set lower than the latest GitHub release: the update tip appears with the link. Run a copy with the release address made unreachable: nothing about updates appears. With the current version: nothing appears.
-- **Languages:** the Finnish page (R4) asked in English gets an English report with Finnish quotes, short translations, and new copy in Finnish. Page A asked in Finnish gets a Finnish report; word counts are unchanged.
+- **Languages:** the Finnish page (R4) asked in English gets an English report with Finnish quotes, short translations, and new copy in Finnish. Page A asked in Finnish gets a Finnish report (labels and tip too), with Jerry's block in the page's language (English); word counts are unchanged.
 - **"Can you":** page A asked once with "can you" and once with "can she" gives the same result and reading effort.
 - **Short reports:** mission reports on A, B, and C are no more than about 10% longer than in the previous release, with no new sections.
 
