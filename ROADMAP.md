@@ -98,6 +98,7 @@ A failed test blocks the release until it is fixed or explained.
 - An agency gets one profile skill holding all its clients' profiles.
 - **Decision, 28 Nov 2026: profiles live in their own small skill** (for example "nbf-grandma-profile"), not inside a company copy of Grandma. The admin uploads it once for the whole organization; everyone uses the plain public Grandma, which finds the profile skill the same way she finds brand skills. Grandma updates never need a rebuilt company ZIP, and editing a profile means re-uploading only the small skill. (The other option, a shared doc read through a connector, was not picked.) v1.4 company ZIPs keep working.
 - **Decision, 28 Nov 2026: v1.5 starts right away,** before the NBF rollout. This changes the original order (v1.4, rollout, v1.5). The profile skill also makes the rollout simpler: the admin uploads plain Grandma plus the NBF profile skill once.
+- **Decision, 1 Dec 2026: step-by-step handover after setup (in v1.5.0).** When Grandma creates a profile skill, she ends setup with short numbered steps in plain words: where to upload it (on your own, or by the admin for the whole team), how to check it works (run a check on one of the company's pages and look for "Profile: [company]"), and how to change it or add a client later (ask Grandma, then upload the new version, which replaces the old one). In Claude Code she installs it herself and says so. Added before the Cowork test, so that test also covers it.
 
 **Pass rules for the v1.5 release check (approved by Théo, 28 Nov 2026):**
 1. Everything from v1.4 still passes.
@@ -111,6 +112,10 @@ A failed test blocks the release until it is fixed or explained. Separately, bef
 
 **v1.5.0 checked against the pass rules, 28 Nov 2026:** rules 1, 2, 3, 4, and 6 pass in Claude Code (full results in `tests/results/v1.5.0.md`). Plain Grandma found the NBF profile skill on her own; the two clients in one agency skill never crossed over; the "Which client?" question came up only when nothing matched. Fixes made along the way: profile skill descriptions are always in quotes (the official checker rejected one with a colon), and adding a client also updates the skill's description. New result rule: when the goal can't be done (for example every ticket sold out), reaching the shop or form where she'd act counts as "Made it, with effort", with what stopped her as a ⛔ point (Slush had split between that and "Gave up"). Approved by Théo, 1 Dec 2026. Still open: rule 5, Théo's Cowork test.
 - Find an agency or freelancer to test it.
+
+## Later (after v1.5)
+
+- **Fallback profile from brand skills (decision, 1 Dec 2026).** In Cowork and claude.ai, Grandma can't save a profile herself: uploaded skills are read-only, and only a person can upload one. So when there is no profile but brand skills are installed, she quietly builds a temporary profile from them (and the website) for that report: voice, words, readers, and main actions. Teams then get on-brand results before anyone uploads a profile skill. Release number to be decided.
 
 ## Launch
 
