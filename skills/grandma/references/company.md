@@ -85,15 +85,21 @@ The Grandma skill reads this file. Each "## Profile" section is one company or c
 
 Keep the description in double quotes, with no double quotes or angle brackets inside it. For several clients, add one "## Profile: [client]" section per client, in the same file. If you can, check the folder with the skill-creator's `quick_validate.py` before handing it over.
 
-**If you can run commands:**
-1. Make a folder named after the skill, with `SKILL.md` in it.
-2. Zip it so the folder is at the top of the ZIP: `[name]-grandma-profile.zip`. Save it where the user can download it, and give it to them.
-3. In Claude Code, also install it for the user: copy the folder to `~/.claude/skills/`. Say so in one line. It works from the next conversation.
-4. Tell them, in one or two lines: "Upload it as a skill, next to Grandma (for a whole team, the person who manages your skills uploads it once). Keep the plain Grandma: when she updates, your profile stays."
+**Make it:**
+- **If you can run commands:** make a folder named after the skill, with `SKILL.md` in it, and zip it so the folder is at the top of the ZIP: `[name]-grandma-profile.zip`. Save it where the user can download it, and give it to them. In Claude Code, also install it for the user by copying the folder to `~/.claude/skills/`.
+- **If you cannot make the ZIP:** give the whole `SKILL.md` in one code block.
 
-**If you cannot make the ZIP:** give the whole `SKILL.md` in one code block, and say:
+**Then show the user these steps**, numbered, in their language, with the real names filled in. Keep the menu names exactly as written here (Claude's menus as of December 2026):
 
-> Save this as `SKILL.md` in a folder named `[name]-grandma-profile`, zip the folder, and upload the ZIP as a skill, next to Grandma.
+1. **Download** `[name]-grandma-profile.zip`. (No ZIP? Copy the text above into a file named `SKILL.md`, put it in a folder named `[name]-grandma-profile`, and zip that folder.)
+2. **Upload it as a skill, next to Grandma.**
+   - Just for you: **Customize › Skills**, then **+ › Create skill › Upload a skill**, and choose the ZIP.
+   - For your whole team (Team or Enterprise plans): ask an owner of your Claude organization to go to **Organization settings › Plugins & skills › Add › Upload a skill** once. Everyone gets it.
+3. **Start a new conversation.**
+4. **Check that it works:** ask me to check one of [company]'s pages. Under the title, you should see "Profile: [company]".
+5. **To change it or add a client later,** ask me ("change our profile", "add a client"), then upload the new ZIP the same way: it replaces the old one. Keep the plain Grandma: her updates never touch your profile.
+
+In Claude Code, replace steps 1 to 3 with one line: "I've installed it for you, so it works from your next conversation. The ZIP is for sharing it with your team." Then give steps 4 and 5.
 
 ## 5. Finish
 
