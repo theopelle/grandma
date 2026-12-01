@@ -115,7 +115,7 @@ A failed test blocks the release until it is fixed or explained. Separately, bef
 
 ## Later (after v1.5)
 
-- **Fallback profile from brand skills (decision, 1 Dec 2026).** In Cowork and claude.ai, Grandma can't save a profile herself: uploaded skills are read-only, and only a person can upload one. So when there is no profile but brand skills are installed, she quietly builds a temporary profile from them (and the website) for that report: voice, words, readers, and main actions. Teams then get on-brand results before anyone uploads a profile skill. Release number to be decided.
+- **Fallback profile from brand skills (decision, 1 Dec 2026).** In Cowork and claude.ai, Grandma can't save a profile herself: uploaded skills are read-only, and only a person can upload one. So when there is no profile but brand skills are installed, she quietly builds a temporary profile from them (and the website) for that report: voice, words, readers, and main actions. Teams then get on-brand results before anyone uploads a profile skill. Nothing is saved or uploaded: for a single company with brand skills, the profile skill becomes optional, an extra for more consistent results. Agencies still need one, because only a profile skill links each client to its web addresses. Release number to be decided.
 
 ## Launch
 
